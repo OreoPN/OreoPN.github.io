@@ -1,7 +1,3 @@
-# Phanuphong Srisuyong
-
----
-
 ## Full name & Nickname
 
 - Phanuphong Srisuyong
