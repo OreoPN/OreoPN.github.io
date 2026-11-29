@@ -4,3 +4,7 @@
 - Phai
 
 ![Profile picture](imgs/profile.jpg)
+
+---
+
+[← กลับหน้าหลัก](./)

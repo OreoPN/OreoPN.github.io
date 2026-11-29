@@ -52,3 +52,7 @@
 - [ISC2 CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
 - [NIST CSRC Glossary — steganography](https://csrc.nist.gov/glossary/term/steganography)
 - [MITRE ATT&CK T1027.003 — Steganography](https://attack.mitre.org/techniques/T1027/003/)
+
+---
+
+[← กลับหน้าหลัก](./)
