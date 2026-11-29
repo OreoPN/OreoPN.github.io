@@ -1,15 +1,13 @@
-# Phanuphong Srisuyong
-
-## ส่งงาน วิชา Selected Topic
+## งานวิชา Selected Topic
 
 ### 1. GitHub Page
 
-*หน้าโปรไฟล์ส่วนตัว เขียนด้วย Markdown และเผยแพร่ผ่าน GitHub Pages*
+*แนะนำตัวสั้นๆ พร้อมรูปโปรไฟล์ ฝึกใช้ bullet และแทรกรูปจากโฟลเดอร์ด้วย Markdown*
 
 - ลิงก์ส่งงาน: [My Profile](Profile)
 
 ### 2. Int'l Computer Security Day
 
-*อธิบายศัพท์ด้านความมั่นคงปลอดภัย พร้อมนิยาม คำแปล และตัวอย่างการใช้งาน*
+*Keyword ที่เลือกคือ Steganography: นิยามจาก CISSP และ NIST คำแปลจาก GenAI และตัวอย่างการซ่อนข้อมูลในโลกจริง*
 
 - ลิงก์ส่งงาน: [Steganography](Steganography)
