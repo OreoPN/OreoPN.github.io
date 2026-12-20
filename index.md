@@ -17,3 +17,9 @@
 *การ์ดอวยพรคริสต์มาสและปีใหม่ 2027 ที่ซ่อนข้อความลับไว้ในรูปด้วยเทคนิค Steganography*
 
 - ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](Xmas)
+
+### 4. Integrity Checking in Linux
+
+*สร้างไฟล์แล้วตรวจค่า hash ด้วย sha256sum จากนั้นแก้ไขไฟล์และตรวจ hash อีกครั้ง เพื่อดูว่าค่า hash เปลี่ยนเมื่อเนื้อหาเปลี่ยน*
+
+- ลิงก์ส่งงาน: [Integrity Checking in Linux](Integrity-Checking)
