@@ -11,3 +11,9 @@
 *Keyword ที่เลือกคือ Steganography: นิยามจาก CISSP และ NIST คำแปลจาก GenAI และตัวอย่างการซ่อนข้อมูลในโลกจริง*
 
 - ลิงก์ส่งงาน: [Steganography](Steganography)
+
+### 3. X'Mas & NY 2027 Card - Steganography
+
+*การ์ดอวยพรคริสต์มาสและปีใหม่ 2027 ที่ซ่อนข้อความลับไว้ในรูปด้วยเทคนิค Steganography*
+
+- ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](Xmas)
