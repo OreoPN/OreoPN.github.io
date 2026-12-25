@@ -15,8 +15,8 @@
 | `phanuphog` | PowerShell (Windows)   | pts/3    | 172.20.10.6 |
 
 > `thanakrit` และ `phoodis` เชื่อมต่อจากเครื่องเดียวกัน จึงแสดง IP เดียวกัน
->
-> ## ขั้นตอนการทำ
+
+## ขั้นตอนการทำ
 
 1. ใช้ `root` สร้าง user ให้สมาชิกแต่ละคนและกำหนดรหัสผ่าน
 
@@ -50,7 +50,7 @@
    who
    ```
 
-   ## รูปผลการทดลอง
+## รูปผลการทดลอง
 
 ### การสร้าง User บนเครื่อง Server
 
@@ -81,9 +81,11 @@
 
 ## สมาชิกกลุ่ม Business
 
-## Let's Collab
-
 - [Waranya Panphadung 6630250427 (`waranya`)](https://waranya-pan.github.io/Lets-collab)
 - [Thanakrit Sirisrisakdet 6630250141 (`thanakrit`)](https://tunza007.github.io/Lets-collab)
 - [Phoodis Phokhamart 6630250371 (`phoodis`)](https://phoodis.github.io/Lets-collab)
 - [Phanuphong Srisuyong 6630250362 (`phanuphog`)](https://OreoPN.github.io/Lets-collab)
+
+---
+
+[← กลับหน้าหลัก](./)

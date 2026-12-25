@@ -23,3 +23,10 @@
 *สร้างไฟล์แล้วตรวจค่า hash ด้วย sha256sum จากนั้นแก้ไขไฟล์และตรวจ hash อีกครั้ง เพื่อดูว่าค่า hash เปลี่ยนเมื่อเนื้อหาเปลี่ยน*
 
 - ลิงก์ส่งงาน: [Integrity Checking in Linux](Integrity-Checking)
+
+### 5. Let's Collab (งานกลุ่ม)
+
+*สร้าง user ให้สมาชิกแต่ละคนบน CentOS 7 แล้ว SSH เข้าพร้อมกันจากคนละโปรแกรม และตรวจผู้ใช้ที่ออนไลน์ด้วย `who`*
+
+- ลิงก์ส่งงาน: [Let's Collab](Lets-collab)
+- งานของเพื่อนในกลุ่ม: [Waranya](https://waranya-pan.github.io/Lets-collab) · [Thanakrit](https://tunza007.github.io/Lets-collab) · [Phoodis](https://phoodis.github.io/Lets-collab)
