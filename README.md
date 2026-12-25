@@ -10,6 +10,7 @@
 - X'Mas & NY 2027 Card: [oreopn.github.io/Xmas](https://oreopn.github.io/Xmas)
 - Integrity Checking in Linux: [oreopn.github.io/Integrity-Checking](https://oreopn.github.io/Integrity-Checking)
 - Let's Collab (งานกลุ่ม): [oreopn.github.io/Lets-collab](https://oreopn.github.io/Lets-collab)
+- Security Controls in Daily Life (งานกลุ่ม): [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors) · [Encryption](https://oreopn.github.io/Encryption)
 
 ## ไฟล์ใน repo
 
@@ -19,8 +20,9 @@
 - `Xmas.md` หน้าการ์ดคริสต์มาสและปีใหม่
 - `Integrity-Checking.md` หน้าการตรวจความถูกต้องของไฟล์ใน Linux
 - `Lets-collab.md` หน้างานกลุ่ม SSH หลายผู้ใช้บน Linux Server
+- `Smoke_Detectors.md` และ `Encryption.md` หน้างาน Security Controls in Daily Life
 - `imgs/` โฟลเดอร์เก็บรูปงานเดี่ยว
-- `img/` โฟลเดอร์เก็บรูปงาน Let's Collab
+- `img/` โฟลเดอร์เก็บรูปงานกลุ่ม
 
 ## สมาชิกกลุ่ม Business (Let's Collab)
 

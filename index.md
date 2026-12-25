@@ -30,3 +30,9 @@
 
 - ลิงก์ส่งงาน: [Let's Collab](Lets-collab)
 - งานของเพื่อนในกลุ่ม: [Waranya](https://waranya-pan.github.io/Lets-collab) · [Thanakrit](https://tunza007.github.io/Lets-collab) · [Phoodis](https://phoodis.github.io/Lets-collab)
+
+### 6. Security Controls in Daily Life (งานกลุ่ม)
+
+*วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
+
+- ลิงก์ส่งงาน: [Smoke Detectors / Fire Alarms](Smoke_Detectors) · [Encryption](Encryption)
