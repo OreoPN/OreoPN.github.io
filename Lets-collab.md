@@ -15,42 +15,27 @@
 | `phanuphog` | PowerShell (Windows)   | pts/3    | 172.20.10.6 |
 
 > `thanakrit` และ `phoodis` เชื่อมต่อจากเครื่องเดียวกัน จึงแสดง IP เดียวกัน
+>
+> ## ขั้นตอนการทดลอง
 
-## ขั้นตอนการทำ
+**1. ตรวจสอบหมายเลข IP ของเครื่อง CentOS 7:** ใช้คำสั่ง `ifconfig` เพื่อดูเลข IP สำหรับใช้เชื่อมต่อ
 
-1. ใช้ `root` สร้าง user ให้สมาชิกแต่ละคนและกำหนดรหัสผ่าน
+**2. สร้าง user ตามชื่อของแต่ละคนและตั้งรหัสผ่านด้วย root**
 
-   ```
-   useradd waranya
-   passwd waranya
+```bash
+useradd username
+passwd username
+```
 
-   useradd thanakrit
-   passwd thanakrit
+**3. ให้ทุกคนเชื่อมต่อ SSH เข้ามาที่ IP ของเซิร์ฟเวอร์พร้อมกันจากคนละแอป/อุปกรณ์**
 
-   useradd phanuphog
-   passwd phanuphog
+```bash
+ssh <username>@<server-ip>
+```
 
-   useradd phoodis
-   passwd phoodis
-   ```
+**4. ตรวจสอบผู้ใช้งานที่ออนไลน์อยู่พร้อมกันด้วยคำสั่ง `who`:** ระบบจะแสดงรายชื่อ user ทุกคนที่เชื่อมต่อค้างไว้ พร้อม Terminal (pts/0, pts/1, ...) และเลข IP ของแต่ละเครื่อง
 
-2. ตั้งค่า `UseDNS no` ในไฟล์ `/etc/ssh/sshd_config` แล้วรีสตาร์ท `sshd` เพื่อให้ `who` แสดงเป็นเลข IP แทนชื่อเครื่อง
-
-   ```
-   vi /etc/ssh/sshd_config
-   # แก้เป็น UseDNS no
-   systemctl restart sshd
-   ```
-
-3. สมาชิกทุกคน SSH เข้ามาที่ `172.20.10.4` พร้อมกัน แล้วใช้คำสั่ง `whoami` และ `who` ตรวจสอบผู้ใช้ที่ออนไลน์อยู่
-
-   ```
-   ssh ชื่อuser@172.20.10.4
-   whoami
-   who
-   ```
-
-## รูปผลการทดลอง
+   ## รูปผลการทดลอง
 
 ### การสร้าง User บนเครื่อง Server
 
@@ -81,11 +66,9 @@
 
 ## สมาชิกกลุ่ม Business
 
+## Let's Collab
+
 - [Waranya Panphadung 6630250427 (`waranya`)](https://waranya-pan.github.io/Lets-collab)
 - [Thanakrit Sirisrisakdet 6630250141 (`thanakrit`)](https://tunza007.github.io/Lets-collab)
 - [Phoodis Phokhamart 6630250371 (`phoodis`)](https://phoodis.github.io/Lets-collab)
 - [Phanuphong Srisuyong 6630250362 (`phanuphog`)](https://OreoPN.github.io/Lets-collab)
-
----
-
-[← กลับหน้าหลัก](https://oreopn.github.io/)
