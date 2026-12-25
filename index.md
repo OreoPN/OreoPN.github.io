@@ -1,36 +1,48 @@
-# 🔐 Selected Topic Portfolio
+# 🔐 Selected Topic
 
-> รวมงานวิชา Selected Topic ของ **Phanuphong Srisuyong (Phai)** · รหัสนิสิต 6630250362 · Computer Science
+> รวมงานวิชา Selected Topic ของ **Phanuphong Srisuyong (Phai)** · 6630250362
 
 ---
 
 ## 👤 งานเดี่ยว
 
-| No | งาน | รายละเอียด | ลิงก์ |
-|:---:|---|---|:---:|
-| 1 | 🪪 **GitHub Page** | แนะนำตัวพร้อมรูปโปรไฟล์ ฝึกใช้ bullet และแทรกรูปจากโฟลเดอร์ด้วย Markdown | [🔗](https://oreopn.github.io/Profile) |
-| 2 | 🕵️ **Int'l Computer Security Day** | Keyword: Steganography นิยามจาก CISSP และ NIST คำแปลจาก GenAI และตัวอย่างในโลกจริง | [🔗](https://oreopn.github.io/Steganography) |
-| 3 | 🎄 **X'Mas & NY 2027 Card** | การ์ดอวยพรที่ซ่อนข้อความลับไว้ในรูปด้วยเทคนิค Steganography | [🔗](https://oreopn.github.io/Xmas) |
-| 4 | 🧾 **Integrity Checking in Linux** | ตรวจค่า hash ด้วย `sha256sum` ก่อนและหลังแก้ไฟล์ เพื่อดูว่า hash เปลี่ยนตามเนื้อหา | [🔗](https://oreopn.github.io/Integrity-Checking) |
+### 1. 🪪 GitHub Page
+
+*แนะนำตัวสั้นๆ พร้อมรูปโปรไฟล์ ฝึกใช้ bullet และแทรกรูปจากโฟลเดอร์ด้วย Markdown*
+
+- ลิงก์ส่งงาน: [My Profile](https://oreopn.github.io/Profile)
+
+### 2. 🕵️ Int'l Computer Security Day
+
+*Keyword ที่เลือกคือ Steganography: นิยามจาก CISSP และ NIST คำแปลจาก GenAI และตัวอย่างการซ่อนข้อมูลในโลกจริง*
+
+- ลิงก์ส่งงาน: [Steganography](https://oreopn.github.io/Steganography)
+
+### 3. 🎄 X'Mas & NY 2027 Card - Steganography
+
+*การ์ดอวยพรคริสต์มาสและปีใหม่ 2027 ที่ซ่อนข้อความลับไว้ในรูปด้วยเทคนิค Steganography*
+
+- ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](https://oreopn.github.io/Xmas)
+
+### 4. 🧾 Integrity Checking in Linux
+
+*สร้างไฟล์แล้วตรวจค่า hash ด้วย `sha256sum` จากนั้นแก้ไขไฟล์และตรวจ hash อีกครั้ง เพื่อดูว่าค่า hash เปลี่ยนเมื่อเนื้อหาเปลี่ยน*
+
+- ลิงก์ส่งงาน: [Integrity Checking in Linux](https://oreopn.github.io/Integrity-Checking)
 
 ---
 
-## 👥 งานกลุ่ม · กลุ่ม Business
+## 👥 งานกลุ่ม
 
-| No | งาน | รายละเอียด | ลิงก์ |
-|:---:|---|---|:---:|
-| 1 | 🛡️ **Security Controls in Daily Life** | วิเคราะห์ Security Control ในชีวิตประจำวัน ว่าเป็นประเภทไหนและทำหน้าที่อะไร | [Encryption](https://oreopn.github.io/Encryption) · [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors) |
-| 2 | 🤝 **Let's Collab** | สร้าง user ให้สมาชิกบน CentOS 7 แล้ว SSH เข้าพร้อมกันจากคนละโปรแกรม และตรวจด้วย `who` | [🔗](https://oreopn.github.io/Lets-collab) |
+### 1. 🛡️ Security Controls in Daily Life
 
-### สมาชิกในกลุ่ม
+*วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
 
-| Fullname | Student ID | GitHub Page |
-|---|:---:|:---:|
-| Waranya Panphadung | 6630250427 | [waranya-pan.github.io](https://waranya-pan.github.io) |
-| Thanakrit Sirisrisakdet | 6630250141 | [tunza007.github.io](https://tunza007.github.io) |
-| Phoodis Phokhamart | 6630250371 | [phoodis.github.io](https://phoodis.github.io) |
-| Phanuphong Srisuyong | 6630250362 | [oreopn.github.io](https://oreopn.github.io) |
+- ลิงก์ส่งงาน: [Encryption](https://oreopn.github.io/Encryption), [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors)
 
----
+### 2. 🤝 Let's Collab
 
-📂 Source code: [github.com/OreoPN/OreoPN.github.io](https://github.com/OreoPN/OreoPN.github.io)
+*สร้าง user ให้สมาชิกแต่ละคนบน CentOS 7 แล้ว SSH เข้าพร้อมกันจากคนละโปรแกรม และตรวจผู้ใช้ที่ออนไลน์ด้วย `who`*
+
+- ลิงก์ส่งงาน: [Let's Collab](https://oreopn.github.io/Lets-collab)
+- งานของเพื่อนในกลุ่ม: [Waranya](https://waranya-pan.github.io/Lets-collab) · [Thanakrit](https://tunza007.github.io/Lets-collab) · [Phoodis](https://phoodis.github.io/Lets-collab)
