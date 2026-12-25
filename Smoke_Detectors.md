@@ -29,7 +29,7 @@ title: Security Controls in Daily Life
 
 ### หัวข้ออื่นในงานนี้
 
-- [Encryption](Encryption)
+- [Encryption](https://oreopn.github.io/Encryption)
 
 ## รูปภาพสมาชิกในกลุ่ม
 
@@ -46,4 +46,4 @@ title: Security Controls in Daily Life
 
 ---
 
-[← กลับหน้าหลัก](./)
+[← กลับหน้าหลัก](https://oreopn.github.io/)

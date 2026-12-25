@@ -33,7 +33,7 @@ title: Security Controls in Daily Life
 
 ### หัวข้ออื่นในงานนี้
 
-- [Smoke Detectors](Smoke_Detectors)
+- [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors)
 
 ## รูปภาพสมาชิกในกลุ่ม
 
@@ -50,4 +50,4 @@ title: Security Controls in Daily Life
 
 ---
 
-[← กลับหน้าหลัก](./)
+[← กลับหน้าหลัก](https://oreopn.github.io/)
