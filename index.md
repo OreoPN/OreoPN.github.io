@@ -35,4 +35,4 @@
 
 *วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
 
-- ลิงก์ส่งงาน: [Smoke Detectors / Fire Alarms](Smoke_Detectors) · [Encryption](Encryption)
+- ลิงก์ส่งงาน: [Smoke Detectors](Smoke_Detectors) · [Encryption](Encryption)

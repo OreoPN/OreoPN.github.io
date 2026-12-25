@@ -29,11 +29,20 @@ title: Security Controls in Daily Life
 
 ### หัวข้ออื่นในงานนี้
 
-- [Encryption (การเข้ารหัสข้อมูล)](Encryption)
+- [Encryption](Encryption)
 
 ## รูปภาพสมาชิกในกลุ่ม
 
 ![รูปสมาชิกในกลุ่ม](img/Group.jpg)
+
+## รายชื่อสมาชิกในกลุ่ม Business
+
+| No | Fullname | Student ID | Github Page |
+|---|---|---|---|
+| 1 | Waranya Panphadung | 6630250427 | [Smoke Detectors](https://waranya-pan.github.io/Smoke_Detectors), [Encryption](https://waranya-pan.github.io/Encryption) |
+| 2 | Thanakrit Sirisrisakdet | 6630250141 | [Smoke Detectors](https://tunza007.github.io/Smoke_Detectors), [Encryption](https://tunza007.github.io/Encryption) |
+| 3 | Phoodis Phokhamart | 6630250371 | [Smoke Detectors](https://phoodis.github.io/Smoke_Detectors), [Encryption](https://phoodis.github.io/Encryption) |
+| 4 | Phanuphong Srisuyong | 6630250362 | [Smoke Detectors](https://OreoPN.github.io/Smoke_Detectors), [Encryption](https://OreoPN.github.io/Encryption) |
 
 ---
 
