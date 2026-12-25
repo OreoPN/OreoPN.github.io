@@ -32,7 +32,7 @@
 
 *วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
 
-- ลิงก์ส่งงาน: [Encryption](https://oreopn.github.io/Encryption), [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors)
+- ลิงก์ส่งงาน: [Encryption](https://oreopn.github.io/Encryption)& [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors)
 
 ### 2. Let's Collab
 
