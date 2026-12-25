@@ -86,4 +86,4 @@
 - [Waranya Panphadung 6630250427 (`waranya`)](https://waranya-pan.github.io/Lets-collab)
 - [Thanakrit Sirisrisakdet 6630250141 (`thanakrit`)](https://tunza007.github.io/Lets-collab)
 - [Phoodis Phokhamart 6630250371 (`phoodis`)](https://phoodis.github.io/Lets-collab)
-- [Phanuphong Srisuyong 6630250362 (`phanuphog`)](OreoPN.github.io/Lets-collab)
+- [Phanuphong Srisuyong 6630250362 (`phanuphog`)](https://OreoPN.github.io/Lets-collab)
