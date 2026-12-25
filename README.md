@@ -5,12 +5,18 @@
 ## หน้าเว็บ
 
 - หน้าหลัก: [oreopn.github.io](https://oreopn.github.io)
-- GitHub Page (Profile): [oreopn.github.io/Profile](https://oreopn.github.io/Profile)
-- Int'l Computer Security Day (Steganography): [oreopn.github.io/Steganography](https://oreopn.github.io/Steganography)
-- X'Mas & NY 2027 Card: [oreopn.github.io/Xmas](https://oreopn.github.io/Xmas)
-- Integrity Checking in Linux: [oreopn.github.io/Integrity-Checking](https://oreopn.github.io/Integrity-Checking)
-- Let's Collab (งานกลุ่ม): [oreopn.github.io/Lets-collab](https://oreopn.github.io/Lets-collab)
-- Security Controls in Daily Life (งานกลุ่ม): [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors) · [Encryption](https://oreopn.github.io/Encryption)
+
+### งานเดี่ยว
+
+1. GitHub Page: [Profile](https://oreopn.github.io/Profile)
+2. Int'l Computer Security Day: [Steganography](https://oreopn.github.io/Steganography)
+3. X'Mas & NY 2027 Card: [Xmas](https://oreopn.github.io/Xmas)
+4. Integrity Checking in Linux: [Integrity-Checking](https://oreopn.github.io/Integrity-Checking)
+
+### งานกลุ่ม
+
+1. Security Controls in Daily Life: [Encryption](https://oreopn.github.io/Encryption), [Smoke Detectors](https://oreopn.github.io/Smoke_Detectors)
+2. Let's Collab: [Lets-collab](https://oreopn.github.io/Lets-collab)
 
 ## ไฟล์ใน repo
 

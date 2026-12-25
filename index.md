@@ -1,5 +1,7 @@
 ## งานวิชา Selected Topic
 
+## งานเดี่ยว
+
 ### 1. GitHub Page
 
 *แนะนำตัวสั้นๆ พร้อมรูปโปรไฟล์ ฝึกใช้ bullet และแทรกรูปจากโฟลเดอร์ด้วย Markdown*
@@ -24,15 +26,17 @@
 
 - ลิงก์ส่งงาน: [Integrity Checking in Linux](Integrity-Checking)
 
-### 5. Let's Collab (งานกลุ่ม)
+## งานกลุ่ม
+
+### 1. Security Controls in Daily Life
+
+*วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
+
+- ลิงก์ส่งงาน: [Encryption](Encryption), [Smoke Detectors](Smoke_Detectors)
+
+### 2. Let's Collab
 
 *สร้าง user ให้สมาชิกแต่ละคนบน CentOS 7 แล้ว SSH เข้าพร้อมกันจากคนละโปรแกรม และตรวจผู้ใช้ที่ออนไลน์ด้วย `who`*
 
 - ลิงก์ส่งงาน: [Let's Collab](Lets-collab)
 - งานของเพื่อนในกลุ่ม: [Waranya](https://waranya-pan.github.io/Lets-collab) · [Thanakrit](https://tunza007.github.io/Lets-collab) · [Phoodis](https://phoodis.github.io/Lets-collab)
-
-### 6. Security Controls in Daily Life (งานกลุ่ม)
-
-*วิเคราะห์ Security Control ที่พบในชีวิตประจำวัน ว่าเป็นประเภทไหน (Physical / Technical / Administrative) และทำหน้าที่อะไร (Preventive / Detective)*
-
-- ลิงก์ส่งงาน: [Smoke Detectors](Smoke_Detectors) · [Encryption](Encryption)
